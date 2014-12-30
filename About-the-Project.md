@@ -15,6 +15,3 @@ How does Microblogger accomplish this? The quick/short version is that Microblog
 
 [om]: http://openmicroblog.com
  
-# The Nitty Gritty Details
-
-{{ coming soon }}
