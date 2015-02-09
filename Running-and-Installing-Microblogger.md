@@ -14,8 +14,8 @@ Note: `lxml` is very picky about installation. Make sure you have a working vers
 
 # Installing Microblogger
 
-Hopefully one day installing Microblogger will be as easy as `pip install Microblogger` but today is not that day. As for now, clone the git repo and move it into your /var/www/microblog/ directory. Then run: 
+First, create a new Linux user for Microblogger to run under (for security). Then clone the git repo and move it into your /var/www/microblog/ directory and run: 
 
-    python microblogger.py
+    python config.py
 
-Hopefully that should do it. If you run into any problems, let us know by filing an Issue.
+You will be guided through installing Microblogger. Hopefully that should do it. If you run into any problems, let us know by filing an Issue.
