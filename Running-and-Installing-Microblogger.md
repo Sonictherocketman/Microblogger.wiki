@@ -2,8 +2,6 @@ Microblogger is designed to run on *nix based machines. Please do not attempt to
 
 Since installation varies between OS installations, we will try to keep these instructions current.
 
-**Warning: Installation instructions are incomplete.**
-
 # Installing Dependencies
 
 Microblogger requires a few Python packages to be installed. All of them can be installed using pip.
@@ -14,8 +12,8 @@ Note: `lxml` is very picky about installation. Make sure you have a working vers
 
 # Installing Microblogger
 
-Hopefully one day installing Microblogger will be as easy as `pip install Microblogger` but today is not that day. As for now, clone the git repo and move it into your /var/www/microblog/ directory. Then run: 
+To get started, clone the Microblogger repository into your /var/www/{microblogger_root}/ directory. Then create a new user account for Microblogger to run under. Once that's done, make sure your user has permission to edit the root web directory and run `config.py`.The automated configuration will step you through the rest of the set up and most will be automatic.
 
-    python microblogger.py
+Once the configuration is complete, restart apache `service httpd restart`. You should be good to go!
 
-Hopefully that should do it. If you run into any problems, let us know by filing an Issue.
+If you encounter any issues with installing or running Microblogger, let us know by filing an issue.
