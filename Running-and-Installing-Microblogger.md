@@ -12,8 +12,8 @@ Note: `lxml` is very picky about installation. Make sure you have a working vers
 
 # Installing Microblogger
 
-1. To get started, clone the Microblogger repository into your `/var/www/{microblogger_root}/` directory. 
-2. Then create a new user account for Microblogger to run under. 
+1. To get started, clone the Microblogger repository into your `/var/www/{microblogger}/` directory. 
+2. Then create a new Linux user account for Microblogger to run under. 
 3. Next, add this `none /dev/shm tmpfs rw,nosuid,nodev,noexec 0 0` to `/etc/fstab`
 4. Once that's done, make sure your user has permission to edit the root web directory and run `config.py`.The automated configuration will step you through the rest of the set up and most will be automatic.
 5. Once the configuration is complete, restart apache `service httpd restart`. You should be good to go!
