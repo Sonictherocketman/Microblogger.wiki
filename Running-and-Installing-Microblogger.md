@@ -1,4 +1,4 @@
-Microblogger is designed to run on *nix based machines. Please do not attempt to install it on Windows (Cygwin is untested) It will not work, nor is there any plan to add support for Windows servers.
+Microblogger is designed to run on (Li|U)nix based machines. Please do not attempt to install it on Windows (Cygwin is untested) It will not work, nor is there any plan to add support for Windows servers.
 
 Since installation varies between OS installations, we will try to keep these instructions current.
 
